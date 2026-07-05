@@ -1,0 +1,460 @@
+body{
+padding: 0px;
+margin: 0px;
+box-sizing: border-box;
+background-color: rgb(255, 251, 234);
+}
+.nav-item img{
+width: 40px;
+height: 40px;
+border-radius: 50%;
+border: solid orange 2px;
+}
+.navbar-brand{
+    font-size: 24px;
+line-height: 32px;
+font-weight: 700;
+color: oklch(0.21 0.034 264.665);
+}
+.hold p{
+    font-size: 14px;
+line-height: 20px;
+font-weight: 400;
+color: oklch(0.551 0.027 264.364);
+}
+.nav-item a i{
+    color: rgb(74, 85, 101);
+    transition: all 0.2s;
+}
+.nav-item a:hover i {
+    color: rgb(245, 73, 0);
+}
+.photo{
+    width: 500px;
+    height: 800px;
+    border-bottom-left-radius: 18px;
+    border-top-left-radius: 18px;
+    object-fit: cover;
+}
+.box1{
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+.rate h3{
+font-size: 16px;
+line-height: 24px;
+font-weight: 600;
+color: oklch(0.21 0.034 264.665);
+}
+.views h4{
+font-size: 14px;
+line-height: 20px;
+font-weight: 400;
+color: oklch(0.551 0.027 264.364);
+}
+.down-left{
+    width: 440px;
+     position: absolute;
+    bottom: 45px;
+    left: 7%;   
+}
+.col-4 h4{
+font-size: 14px;
+line-height: 20px;
+font-weight: 400;
+color: oklch(0.551 0.027 264.364);
+}
+.col-4 h3{
+font-size: 16px;
+line-height: 24px;
+font-weight: 700;
+color: oklch(0.21 0.034 264.665);
+}
+.incors i{
+    background-color: #ded8cb;
+    border-radius: 10px;
+    transition: all 0.5;
+}
+.incors i:hover{
+    background-color: rgb(249, 231, 207);
+}
+.words h2{
+font-size: 36px;
+line-height: 40px;
+font-weight: 700;
+color: oklch(0.21 0.034 264.665);
+}
+.words h3{
+font-size: 18px;
+line-height: 28px;
+font-weight: 400;
+color: oklch(0.446 0.03 256.802);
+}
+.easy h4{
+background-color: rgb(219, 252, 231);
+font-size: 12px;
+line-height: 16px;
+font-weight: 600;
+color: oklch(0.527 0.154 150.069);
+padding: 5px 10px;
+border-radius: 20px;
+}
+.catog h4{
+background-color: rgb(219, 234, 254);
+font-size: 12px;
+line-height: 16px;
+font-weight: 600;
+color: oklch(0.488 0.243 264.376);
+padding: 5px 10px;
+border-radius: 20px;
+}
+.skill{
+    position: absolute;
+    top: 47px;
+    left: 20px;
+}
+
+.nav-tabs .nav-link.active, .nav-tabs .nav-item.show .nav-link {
+    color: oklch(0.646 0.222 41.116);
+    background-color: var(--bs-nav-tabs-link-active-bg);
+    border-color: var(--bs-nav-tabs-link-active-border-color);
+}
+.book {
+    color: oklch(0.373 0.034 259.733);
+}
+.nav-tabs .nav-link.active .book {
+    color: oklch(0.646 0.222 41.116);
+}
+.nav-tabs .nav-link {
+color: oklch(0.373 0.034 259.733);
+}
+.nav-tabs .nav-link.active {
+    border-bottom: 3px solid oklch(0.646 0.222 41.116);
+}
+.fade i{
+color: rgb(255, 255, 255);
+background-color: rgb(255, 105, 0);
+padding: 2px 10px;
+border-radius: 100%;
+font-size: 16px;
+line-height: 24px;
+font-weight: 600;
+}
+.coine i{
+color: rgb(255, 255, 255);
+background-color: rgb(255, 105, 0);
+padding:12px 20px;
+border-radius: 15px;
+font-size: 16px;
+line-height: 24px;
+font-weight: 600;
+}
+.line h3{  
+font-size: 16px;
+line-height: 24px;
+font-weight: 600;
+color: oklch(0.373 0.034 259.733);
+}
+.coine h3{  
+font-size: 16px;
+line-height: 24px;
+font-weight: 600;
+color: oklch(0.373 0.034 259.733);
+}
+.bg-spe{
+    background-color: #FFF9EC;
+}
+.navs{
+    width: 90%;
+    margin: auto;
+}
+#myTabContent {
+    height: 380px;
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+.nav-tabs .nav-link {
+    border: 0px;
+    border-top-left-radius:0px;
+    border-top-right-radius:0px;
+}
+.fire i{
+background-color: bisque;
+margin: auto;
+text-align: center;
+padding: 8px 15px;
+border-radius: 10px;
+}
+.gym i{
+background-color: rgb(219, 234, 254);
+margin: auto;
+text-align: center;
+padding: 10px 15px;
+border-radius: 10px;
+}
+.Wheat i{
+background-color: rgb(254, 249, 194);
+margin: auto;
+text-align: center;
+padding: 10px 15px;
+border-radius: 10px;
+}
+.droplet i{
+background-color: rgb(255, 226, 226);
+margin: auto;
+text-align: center;
+padding: 10px 15px;
+border-radius: 10px;
+}
+.cube i{
+background-color: rgb(252, 231, 243);
+margin: auto;
+text-align: center;
+padding: 10px 15px;
+border-radius: 10px;
+}
+.seedling i{
+background-color: rgb(219, 252, 231);
+margin: auto;
+text-align: center;
+padding: 10px 15px;
+border-radius: 10px;
+}
+.fire h4{
+    padding-top: 5px;
+font-size: 16px;
+line-height: 24px;
+font-weight: 500;
+color: oklch(0.373 0.034 259.733);
+}
+.cube h4{
+    padding-top: 5px;
+font-size: 16px;
+line-height: 24px;
+font-weight: 500;
+color: oklch(0.373 0.034 259.733);
+}
+.seedling h4{
+    padding-top: 5px;
+font-size: 16px;
+line-height: 24px;
+font-weight: 500;
+color: oklch(0.373 0.034 259.733);
+}
+.droplet h4{
+    padding-top: 5px;
+font-size: 16px;
+line-height: 24px;
+font-weight: 500;
+color: oklch(0.373 0.034 259.733);
+}
+.gym h4{
+    padding-top: 5px;
+font-size: 16px;
+line-height: 24px;
+font-weight: 500;
+color: oklch(0.373 0.034 259.733);
+}
+.Wheat h4{
+    padding-top: 5px;
+font-size: 16px;
+line-height: 24px;
+font-weight: 500;
+color: oklch(0.373 0.034 259.733);
+}
+.Calories h4{
+font-size: 20px;
+line-height: 28px;
+font-weight: 700;
+color: oklch(0.21 0.034 264.665);
+}
+.Protein h4{
+font-size: 20px;
+line-height: 28px;
+font-weight: 700;
+color: oklch(0.21 0.034 264.665);
+}
+.Fat h4{
+font-size: 20px;
+line-height: 28px;
+font-weight: 700;
+color: oklch(0.21 0.034 264.665);
+}
+.Carbohydrates h4{
+font-size: 20px;
+line-height: 28px;
+font-weight: 700;
+color: oklch(0.21 0.034 264.665);
+}
+.Fiber h4{
+font-size: 20px;
+line-height: 28px;
+font-weight: 700;
+color: oklch(0.21 0.034 264.665);
+}
+.Sodium h4{
+font-size: 20px;
+line-height: 28px;
+font-weight: 700;
+color: oklch(0.21 0.034 264.665);
+}
+.bg-gray {
+    background-color: rgb(249, 250, 251);
+}
+.bg-yllow{
+    border-left: solid orange 4px;
+    background-color: rgb(255, 251, 235);
+}
+.bg-yllow i{
+    background-color: #FFF9EC;
+    font-size: 22px;
+}
+.bg-yllow h3{
+color: oklch(0.373 0.034 259.733);
+font-size: 16px;
+line-height: 24px;
+font-weight: 400;
+}
+.try-btn{
+    background: linear-gradient(90deg, #ff7a00, #ff2d55);
+    color: white;
+    border: none;
+    border-radius: 16px;
+    padding: 14px 25px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    transition: all .5s;
+    box-shadow: 0 8px 20px rgba(255,122,0,.25);
+}
+.try-btn i{
+    font-size: 20px;
+}
+.try-btn:hover{
+    background: rgb(232, 0, 6);
+    transform: scale(1.08);
+    box-shadow: 0 12px 30px rgba(255,165,0,.45);
+}
+.w-90{
+    width: 90%;
+}
+
+img{
+    max-width:100%;
+    height:auto;
+}
+
+.container{
+    max-width:1400px;
+}
+
+.photo{
+    width:100%;
+    height:800px;
+}
+
+.right{
+    overflow-x:hidden;
+}
+
+.words h2{
+    word-break:break-word;
+}
+
+.words h3{
+    word-break:break-word;
+}
+
+.down-left{
+    width:90%;
+    left:50%;
+    transform:translateX(-50%);
+}
+
+#myTabContent{
+    overflow-x:hidden;
+}
+
+.try-btn{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:10px;
+}
+
+.try-btn p{
+    margin:0;
+}
+
+
+
+@media (max-width:992px){
+
+.container.bg-white{
+    display:block !important;
+}
+
+.container.bg-white>div:first-child{
+    width:100% !important;
+}
+
+.container.bg-white>.right{
+    width:100% !important;
+}
+
+.photo{
+    width:100%;
+    height:450px;
+    border-radius:18px 18px 0 0;
+}
+
+.box1{
+    top:15px;
+    left:15px;
+}
+
+.down-left{
+    position:absolute;
+    width:90%;
+    bottom:20px;
+}
+
+.skill{
+    position:absolute;
+    top: 20px;
+    /* margin-left:5%;
+    margin-bottom:20px; */
+}
+
+.top-right{
+    width:90%;
+    margin:auto;
+    padding-top:10px !important;
+}
+
+.words h2{
+    font-size:30px;
+}
+
+.words h3{
+    font-size:17px;
+}
+
+.right{
+    padding-bottom:30px;
+}
+
+#myTabContent{
+    height:auto;
+    max-height:450px;
+}
+
+.try-btn{
+    margin:30px auto !important;
+    display:flex;
+}
+
+}

@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>what-is-for-dinner</title>
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/about.css">
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<body">
+   <nav class="bg-body-secondary">
+    <div class="container">
+    <nav class="navbar navbar-expand-lg d-flex">
+  <div class="container-fluid">
+   <div class="d-flex justify-content-center align-content-center gap-3 pt-1 pt-2"> <div><i class="fa-solid fa-utensils bg-danger fs-5 p-3 rounded-circle" style="color: rgb(245, 245, 245);"></i></div>
+    <div class="flex-column hold"><a class="navbar-brand" href="#">What's For Dinner</a><p>Your daily meal inspiration</p></div></div>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo02" aria-controls="navbarTogglerDemo02" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarTogglerDemo02">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 d-flex gap-2">
+        <li class="nav-item">
+          <a class="nav-link pt-3" aria-current="page" href="#"><i class="fa-solid fa-bookmark fs-5" ></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link pt-3" href="#"><i class="fa-solid fa-clock-rotate-left fs-5" ></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link pt-3" href="#"><i class="fa-solid fa-gear fs-5" ></i></a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link rounded-circle" href="#"><img class="" src="imgs/avatar-4.jpg" alt="nav-man"></a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+   </div>
+   </nav>
+   <main>
+    <section>
+        <div class="container bg-white mt-5 rounded-4 px-0 d-lg-flex">
+            <div class=" w-50 position-relative">
+                <div class="left-img"></div>
+                <div><img id="photo" class="photo" src="" alt=""></div>
+                <div class="d-flex gap-2 justify-content-center align-content-center  position-absolute box1 bg-white rounded-5 my-auto px-3 pt-2">
+                    <div><i class="fa-solid fa-star fs-5" style="color: rgb(255, 212, 59);"></i></div>
+                    <div class="rate"><h3 id="rate"></h3></div>
+                    <div class="views"><h4 id="views"></h4></div>
+                </div>
+                <div class="down-left d-flex gap-1 bg-white rounded-4 px-3 py-4">
+                    <div class="col-4 flex-column justify-content-center align-content-center text-center">
+                        <div><i class="fs-5 fa-solid fa-clock" style="color: rgb(245, 73, 0);"></i></div>
+                        <div><h4>Prep Time</h4></div>
+                        <div><h3  id="preptime"></h3></div>
+                    </div>
+                    <div class="col-4 flex-column justify-content-center align-content-center text-center">
+                        <div><i class="fs-5 fa-solid fa-fire-burner" style="color: rgb(251, 44, 54);"></i></div>
+                        <div><h4>Cook Time</h4></div>
+                        <div><h3 id="CookTime"></h3></div>
+                    </div>
+                    <div class="col-4 flex-column justify-content-center align-content-center text-center">
+                        <div><i class="fs-5 fa-solid fa-users" style="color: rgb(43, 127, 255);"></i></div>
+                        <div><h4>Servings</h4></div>
+                        <div><h3 id="Servings"></h3></div>
+                    </div>
+
+                </div>
+            </div>
+            <div class="py-5 right w-75 overflow-y-auto position-relative">
+                <div class="top-right d-flex justify-content-between pt-5 w-90 mx-auto">
+                    <div class="words left-top-right"><h2 id="mealname"></h2><h3 id="disc"></h3></div>
+                    <div class="incors pe-4 d-flex  gap-1">
+                        <a href="#"><i class="fa-solid fa-bookmark p-3" style="color: rgb(236, 70, 0);"></i></a>
+                        <a href="#"><i class="fa-solid fa-share-nodes p-3" style="color: rgb(236, 70, 0);"></i></a>
+                    </div>
+                </div>
+                <div class="position-absolute skill">
+                    <div class="easy rounded-4 d-inline-block"><h4 id="Easy"></h4></div>
+                    <div class="p-2 catog d-inline-block"><h4 id="catog"></h4></div>
+                </div>
+                <div class="navs mt-5">
+                    <ul class="nav nav-tabs text-bg-white justify-content-evenly" id="myTab" role="tablist">
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link active" id="home-tab" data-bs-toggle="tab" data-bs-target="#home-tab-pane"><i class="fa-solid fa-list-check book"></i> Ingredients</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="profile-tab" data-bs-toggle="tab" data-bs-target="#profile-tab-pane"><i class="fa-slab fa-solid fa-book-open book"></i> Instructions</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="contact-tab" data-bs-toggle="tab" data-bs-target="#contact-tab-pane"><i class="fa-solid fa-chart-pie book"></i> Nutrition</button>
+                        </li>
+                        <li class="nav-item" role="presentation">
+                            <button class="nav-link" id="disabled-tab" data-bs-toggle="tab" data-bs-target="#disabled-tab-pane"><i class="fa-solid fa-lightbulb book"></i> Chef's Tips</button>
+                        </li>
+                    </ul>
+                    <div class="tab-content mt-4 p-4 bg-white rounded-3 overflow-auto" id="myTabContent">
+                        <div class="tab-pane fade show active" id="home-tab-pane">
+                            <div class="line"><h3 id="one"></h3></div>
+                            <div class="line mt-3"><h3 id="tow"></h3></div>
+                            <div class="line mt-3"><h3 id="three"></h3></div>
+                            <div class="line mt-3"><h3 id="foure"></h3></div>
+                            <div class="line mt-3"><h3 id="five"></h3></div>
+                            <div class="line mt-3"><h3 id="six"></h3></div>
+                            <div class="line mt-3"><h3 id="seven"></h3></div>
+                            <div class="line mt-3"><h3 id="eight"></h3></div>
+                            <div class="line mt-3"><h3 id="nine"></h3></div>
+                        </div>
+                        <div class="tab-pane fade" id="profile-tab-pane">
+                            <div class="coine d-flex"><h3 id="first"></h3></div>
+                            <div class="coine d-flex mt-3"><h3 id="second"></h3></div>
+                            <div class="coine d-flex mt-3"><h3 id="third"></h3></div>
+                            <div class="coine d-flex mt-3"><h3 id="fourth"></h3></div>
+                            <div class="coine d-flex mt-3"><h3 id="fifth"></h3></div>
+                        </div>
+                        <div class="tab-pane fade" id="contact-tab-pane">
+                            <div class="d-flex gap-2">
+                                <div class="d-flex justify-content-between bg-gray p-3 rounded-3 w-50">
+                                    <div class="d-flex align-items-center fire"><i class="fire fa-solid fa-fire" style="color: rgb(236, 70, 0);"></i><h4 class="ps-3">Calories</h4></div>
+                                    <div class="Calories"><h4 id="Calories"></h4></div>
+                                </div>
+                                <div class="d-flex justify-content-between bg-gray p-3 rounded-3 w-50">
+                                    <div class="d-flex align-items-center gym"><i class="fa-solid fa-dumbbell" style="color: rgb(21, 93, 252);"></i><h4 class="ps-3">Protein</h4></div>
+                                    <div class="Protein"><h4 id="Protein"></h4></div>
+                                </div>
+                            </div>
+                            <div class="d-flex gap-2 mt-3">
+                                <div class="d-flex justify-content-between bg-gray p-3 rounded-3 w-50">
+                                    <div class="d-flex align-items-center Wheat"><i class="fa-solid fa-wheat-awn" style="color: rgb(208, 135, 0);"></i><h4 class="ps-3">Carbohydrates</h4></div>
+                                    <div class="Carbohydrates"><h4 id="Carbohydrates"></h4></div>
+                                </div>
+                                <div class="d-flex justify-content-between bg-gray p-3 rounded-3 w-50">
+                                    <div class="d-flex align-items-center droplet"><i class="fa-solid fa-droplet" style="color: rgb(231, 0, 11);"></i><h4 class="ps-3">Fat</h4></div>
+                                    <div class="Fat"><h4 id="Fat"></h4></div>
+                                </div>
+                            </div>
+                            <div class="d-flex gap-2 mt-3">
+                                <div class="d-flex justify-content-between bg-gray p-3 rounded-3 w-50">
+                                    <div class="d-flex align-items-center seedling"><i class="fa-solid fa-seedling" style="color: rgb(0, 166, 62);"></i><h4 class="ps-3">Fiber</h4></div>
+                                    <div class="Fiber"><h4 id="Fiber"></h4></div>
+                                </div>
+                                <div class="d-flex justify-content-between bg-gray p-3 rounded-3 w-50">
+                                    <div class="d-flex align-items-center cube"><i class="fa-solid fa-cube" style="color: rgb(230, 0, 118);"></i><h4 class="ps-3">Sodium</h4></div>
+                                    <div class="Sodium"><h4 id="Sodium"></h4></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tab-pane fade" id="disabled-tab-pane">
+                            <div class="p-3 border-left d-flex bg-yllow rounded-4"><i class="fa-solid fa-circle-check" style="color: rgb(236, 70, 0);"></i><h3 id="stepone"></h3></div>
+                            <div class="p-3 border-left d-flex bg-yllow rounded-4 mt-4"><i class="fa-solid fa-circle-check" style="color: rgb(236, 70, 0);"></i><h3 id="steptow"></h3></div>
+                            <div class="p-3 border-left d-flex bg-yllow rounded-4 mt-4"><i class="fa-solid fa-circle-check" style="color: rgb(236, 70, 0);"></i><h3 id="stepthree"></h3></div>
+                            <div class="p-3 border-left d-flex bg-yllow rounded-4 mt-4"><i class="fa-solid fa-circle-check" style="color: rgb(236, 70, 0);"></i><h3 id="stepfive"></h3></div>
+                        </div>
+                    </div>
+                </div>
+                <hr class="w-75 mt-4 m-auto">
+                <button onclick="displaymeal(meal)" class="try-btn mt-4 ms-5 ">
+                   <i class="fa-solid fa-arrows-rotate" style="color: white;"></i><p class="ps-2 my-auto">Try Another Recipe</p>
+                </button>
+            </div>
+        </div>
+        
+    </section>
+   </main> 
+
+    
+    <script src="java/bootstrap.bundle.min.js"></script>
+    <script src="java/about.js"></script>
+</body>
